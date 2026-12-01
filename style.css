@@ -1,0 +1,55 @@
+body {
+    background-color: #FFF9F6;
+    color: #4A2C2A;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Pola latar belakang gelombang halus seperti di Lean Canvas */
+.bg-wave-pattern {
+    background-image: radial-gradient(#FADADD 1.5px, transparent 1.5px);
+    background-size: 28px 28px;
+}
+
+/* Efek Mockup E-Book 3D */
+.book-container {
+    perspective: 1200px;
+}
+
+.book-3d {
+    transform: rotateY(-14deg) rotateX(4deg);
+    transform-style: preserve-3d;
+    transition: transform 0.5s cubic-bezier(0.23, 1, 0.32, 1);
+}
+
+.book-container:hover .book-3d {
+    transform: rotateY(-4deg) rotateX(0deg) translateY(-6px);
+}
+
+.book-spine {
+    background: linear-gradient(90deg, #D97B93 0%, #F2B5C1 100%);
+}
+
+/* Animasi melayang lembut */
+@keyframes floatSlow {
+    0%, 100% { transform: translateY(0px); }
+    50% { transform: translateY(-8px); }
+}
+.animate-float {
+    animation: floatSlow 4s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #FFF9F6;
+}
+::-webkit-scrollbar-thumb {
+    background: #F2B5C1;
+    border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+    background: #D97B93;
+}
